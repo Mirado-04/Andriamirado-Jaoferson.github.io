@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>BC4 — Sécuriser | Portfolio Andriamirado Jaoferson</title>
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    :root {
+      /* Couleur officielle de la compétence (ex: Vert pour Sécuriser, Bleu roi pour Surveiller, Rouge pour Administrer) */
+      --comp-color: #02246dea; 
+    }
+    .comp-header {
+      border-left: 6px solid var(--comp-color);
+      padding-left: 1.25rem;
+    }
+    .ce-box {
+      background-color: #f8f9fa;
+      border-left: 4px solid var(--comp-color);
+      border-radius: 0.375rem;
+    }
+    .accordion-button:not(.collapsed) {
+      background-color: rgba(124, 179, 66, 0.12);
+      color: #1f2937;
+      font-weight: 600;
+    }
+    .trace-card {
+      border: 1px solid #091b3f;
+      border-radius: 0.5rem;
+      padding: 1rem;
+      background: #ffffff;
+    }
+  </style>
+</head>
+
+<body class="resume-page">
+
+  <!-- Header / Navigation (identique à vos autres pages) -->
+  <header id="header" class="header d-flex align-items-center light-background sticky-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+      <nav>
+        <ul>
+          <li><a href="index.html"><i class="bi bi-house-fill me-2"></i>Accueil</a></li>
+          <li><a href="a_propos.html"><i class="bi bi-person-fill me-2"></i>À propos</a></li>
+          <li><a href="cv.html"><i class="bi bi-file-text-fill me-2"></i>Curriculum Vitae</a></li>
+          <li><a href="portfolio.html" class="active"><i class="bi bi-files me-2"></i>Portfolio</a></li>
+          <li><a href="contact.html"><i class="bi bi-telephone me-2"></i>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main py-4">
+    <div class="container">
+
+      <!-- Fil d'Ariane -->
+      <nav aria-label="breadcrumb" class="mb-3">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="portfolio.html">Portfolio</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Compétence 4 : Sécuriser</li>
+        </ol>
+      </nav>
+
+      <!-- En-tête de la compétence + Composantes Essentielles -->
+      <div class="comp-header mb-4">
+        <h1 class="fw-bold" style="color: var(--comp-color);">Sécuriser</h1>
+        <p class="lead mb-2">Administrer un système d’information sécurisé — <em>Parcours Cybersécurité</em></p>
+      </div>
+
+      <div class="ce-box p-3 mb-4">
+        <h2 class="h6 fw-bold text-uppercase mb-2"><i class="bi bi-check2-square me-2"></i>Composantes Essentielles (Critères qualité)</h2>
+        <ul class="mb-0 small">
+          <li><strong>CE4.01</strong> | En visant un juste compromis entre exigences de sécurité et contraintes d'utilisation</li>
+          <li><strong>CE4.02</strong> | En respectant les normes et le cadre juridique</li>
+          <li><strong>CE4.03</strong> | En intégrant les dernières technologies</li>
+          <li><strong>CE4.04</strong> | En travaillant en équipe</li>
+          <li><strong>CE4.05</strong> | En sensibilisant efficacement des utilisateurs</li>
+        </ul>
+      </div>
+
+      <!-- Onglets par Niveau (BUT 2 vs BUT 3) -->
+      <ul class="nav nav-pills mb-4" id="pills-tab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="pills-niv1-tab" data-bs-toggle="pill" data-bs-target="#pills-niv1" type="button" role="tab">
+            Niveau 1 (BUT 2) — Sensibiliser aux vulnérabilités et remédiations
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="pills-niv2-tab" data-bs-toggle="pill" data-bs-target="#pills-niv2" type="button" role="tab">
+            Niveau 2 (BUT 3) — Mettre en œuvre un SI sécurisé
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content" id="pills-tabContent">
+        
+        <!-- NIVEAU 1 (BUT 2) -->
+        <div class="tab-pane fade show active" id="pills-niv1" role="tabpanel">
+          <div class="accordion" id="accordionNiv1">
+
+            <!-- AC24.01Cyber -->
+            <div class="accordion-item mb-3 border rounded" id="AC24.01Cyber">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAC2401" aria-expanded="true">
+                  <span class="badge bg-success me-2">AC24.01Cyber</span>
+                  Connaître et utiliser les bonnes pratiques et les recommandations de cybersécurité
+                </button>
+              </h2>
+              <div id="collapseAC2401" class="accordion-collapse collapse show" data-bs-parent="#accordionNiv1">
+                <div class="accordion-body">
+                  
+                  <!-- Bandeau Contexte / SAÉ -->
+                  <div class="d-flex flex-wrap gap-2 align-items-center mb-3">
+                    <span class="badge bg-dark">SAÉ 3.Cyber.04 — Découvrir le pentesting</span>
+                    <span class="badge bg-secondary">R3.Cyber.16</span>
+                    <a href="portfolio.html#sae304" class="btn btn-sm btn-outline-primary ms-auto">
+                      <i class="bi bi-box-arrow-up-right me-1"></i>Voir la fiche projet complète
+                    </a>
+                  </div>
+
+                  <!-- Grille Réflexive -->
+                  <div class="row g-3">
+                    <div class="col-12">
+                      <h3 class="h6 fw-bold text-primary"><i class="bi bi-tools me-1"></i>Ce que j'ai fait</h3>
+                      <p>Description précise des actions réalisées, des outils utilisés (ex. guides ANSSI, audit de configuration, scan de vulnérabilités) et des résultats obtenus.</p>
+                    </div>
+
+                    <!-- Zone de Traces / Preuves -->
+                    <div class="col-12">
+                      <div class="trace-card">
+                        <h4 class="h6 fw-bold mb-2"><i class="bi bi-camera me-1"></i>Traces et preuves</h4>
+                        <div class="row g-2">
+                          <div class="col-md-4">
+                            <a href="assets/img/exemple_preuve.png" class="glightbox">
+                              <img src="assets/img/exemple_preuve.png" class="img-fluid rounded border" alt="Capture de configuration">
+                            </a>
+                            <small class="text-muted d-block mt-1">Figure 1 : Extrait de configuration / rapport</small>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-md-4">
+                      <div class="p-3 bg-light rounded h-100">
+                        <h3 class="h6 fw-bold text-danger"><i class="bi bi-exclamation-triangle me-1"></i>Difficultés</h3>
+                        <p class="small mb-0">Problèmes techniques rencontrés et façon dont ils ont été diagnostiqués.</p>
+                      </div>
+                    </div>
+
+                    <div class="col-md-4">
+                      <div class="p-3 bg-light rounded h-100">
+                        <h3 class="h6 fw-bold text-success"><i class="bi bi-lightbulb me-1"></i>Ce que j'ai appris</h3>
+                        <p class="small mb-0">Compétences techniques et méthodologiques acquises grâce à cette mise en situation.</p>
+                      </div>
+                    </div>
+
+                    <div class="col-md-4">
+                      <div class="p-3 bg-light rounded h-100">
+                        <h3 class="h6 fw-bold text-secondary"><i class="bi bi-arrow-repeat me-1"></i>Ce que je ferai autrement</h3>
+                        <p class="small fst-italic mb-0">Recul critique : améliorations à apporter lors d'une prochaine intervention.</p>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- AC24.02Cyber -->
+            <div class="accordion-item mb-3 border rounded" id="AC24.02Cyber">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAC2402">
+                  <span class="badge bg-success me-2">AC24.02Cyber</span>
+                  Mettre en œuvre les outils fondamentaux de sécurisation d'une infrastructure du réseau
+                </button>
+              </h2>
+              <div id="collapseAC2402" class="accordion-collapse collapse" data-bs-parent="#accordionNiv1">
+                <div class="accordion-body">
+                  <!-- Même structure : Contexte SAÉ 3.Cyber.03 -> Ce que j'ai fait -> Traces -> Difficultés / Appris / Autrement -->
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- NIVEAU 2 (BUT 3) -->
+        <div class="tab-pane fade" id="pills-niv2" role="tabpanel">
+          <div class="alert alert-info">
+            <i class="bi bi-info-circle me-2"></i>Les apprentissages critiques du Niveau 2 (<code>AC34.01Cyber</code> à <code>AC34.04Cyber</code>) seront complétés en 3ᵉ année (Semestres 5 et 6).
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Bouton retour vers Portfolio -->
+  <a href="portfolio.html" class="btn btn-dark position-fixed bottom-0 start-0 m-3 shadow">
+    <i class="bi bi-arrow-left me-1"></i>Retour au Portfolio
+  </a>
+
+  <!-- Vendor JS Files (un seul chargement propre) -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
